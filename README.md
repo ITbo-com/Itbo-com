@@ -49,7 +49,7 @@
 
 | Project | What it is | Stack | Role / Result |
 |---|---|---|---|
-| [**pLAWcess**](https://plawcess.com) | Law-school mentoring matching platform | Next.js · PostgreSQL · TS | Backend & **Security** · 🏆 NE:XT award, funded campus startup club |
+| [**pLAWcess**](https://plawcess.com) · [▶ Demo](https://www.youtube.com/watch?v=Zk-vJ1xKo8U) | Law-school mentoring matching platform | Next.js · PostgreSQL · TS | Backend & **Security** · 🏆 NE:XT award, funded campus startup club |
 | [**Bill:ION**](https://github.com/orca-svg/agent-settlement) | Group-expense settlement where each person's Gemini agent bills, accepts, disputes and mediates on their behalf | Gemini API · Firebase · Cloud Run · Node.js | Payouts & **Security** — field-level encryption, prompt-injection guard, Firestore rules tests · 🏅 GDGoC DevFest 2026 Honorable Mention |
 | **FSI AI Academy Camp** | Financial-LLM red-teaming (Financial Security Institute × Selectstar) | LLM red-teaming · Guardrails · OWASP LLM Top 10 | 🥇 **Excellence Award (team round)** · individual round 27/34 successful attacks (79% ASR) |
 | **LG Aimers** | LLM compression / quantization | W8A8 · KV-cache | ✅ Completed |

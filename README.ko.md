@@ -48,7 +48,7 @@
 
 | 프로젝트                                                         | 내용                                  | 스택                                          | 역할 / 성과                                                                            |
 | ------------------------------------------------------------ | ----------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [**pLAWcess**](https://plawcess.com)                         | 로스쿨 멘토링 매칭 플랫폼                      | Next.js · PostgreSQL · TS                   | 백엔드·**보안** · 🏆 NE:XT 장려상, 교내 창업 동아리 선정                                            |
+| [**pLAWcess**](https://plawcess.com) · [▶ 시연영상](https://www.youtube.com/watch?v=Zk-vJ1xKo8U) | 로스쿨 멘토링 매칭 플랫폼                      | Next.js · PostgreSQL · TS                   | 백엔드·**보안** · 🏆 NE:XT 장려상, 교내 창업 동아리 선정                                            |
 | [**Bill:ION**](https://github.com/orca-svg/agent-settlement) | 각자의 Gemini 비서끼리 청구·수락·이의·중재하는 정산 웹앱 | Gemini API · Firebase · Cloud Run · Node.js | 송금·**보안** — 계좌·위치 필드 암호화, 프롬프트 주입 대비, Firestore 규칙 테스트 · 🏅 GDGoC DevFest 2026 장려상 |
 | **금융보안 AI 아카데미 캠프**                                          | 금융 LLM 레드티밍 (금융보안원 × 셀렉트스타)         | LLM 레드티밍 · 가드레일 · OWASP LLM Top 10          | 🥇 **팀전 우수상** · 개인전 공격 성공 27/34 (ASR 79%)                                          |
 | **LG Aimers**                                                | LLM 경량화·양자화                         | W8A8 · KV-cache                             | ✅ 수료                                                                               |
