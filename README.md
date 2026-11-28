@@ -17,7 +17,7 @@
 
 ### 🏅 Highlights
 - 🏅 **GDGoC DevFest 2026 “Tell the Vision” Hackathon** — Honorable Mention (4th of 10 teams) · group-expense settlement run by AI agents — owned payouts & security/privacy
-- 🏆 **NE:XT Software Competition** — Honorable Mention (top 8 of 45 teams)
+- 🏆 **NE:XT Software Competition** — Honorable Mention (tied 5th of 45 teams)
 - 🥇 **FSI AI Academy Camp** — **Excellence Award** in the team round · financial-LLM red-teaming (Financial Security Institute × Selectstar)
 - 🔐 **Security** — OWASP Top 10 mapping & security audits on pLAWcess
 - 📜 Certs — **Linux Master Lv.1 · Network Administrator Lv.2 · SQLD · Craftsman Information Processing · Craftsman Information Equipment Operation**
