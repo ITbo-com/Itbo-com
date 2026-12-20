@@ -53,7 +53,7 @@
 | [**Bill:ION**](https://github.com/orca-svg/agent-settlement) | Group-expense settlement where each person's Gemini agent bills, accepts, disputes and mediates on their behalf | Gemini API · Firebase · Cloud Run · Node.js | Payouts & **Security** — field-level encryption, prompt-injection guard, Firestore rules tests · 🏅 GDGoC DevFest 2026 Honorable Mention |
 | **FSI AI Academy Camp** | Financial-LLM red-teaming (Financial Security Institute × Selectstar) | LLM red-teaming · Guardrails · OWASP LLM Top 10 | 🥇 **Excellence Award (team round)** · individual round 27/34 successful attacks (79% ASR) |
 | [**Review → Product Retrieval**](https://github.com/ITbo-com/20262R0136DATA30400) | Given 5 reviews of an unknown product, find it among 50,000 catalog items (course Kaggle competition, Recall@10) | Python · PyTorch · Transformers · BM25 · AWS SageMaker | Solo course project — hybrid retrieval → cross-encoder reranking → collection-level evidence · public leaderboard Recall@10 **0.50 (BM25) → 0.87** · one-script reproduction, ACM-format report |
-| **LG Aimers** | LLM compression / quantization | W8A8 · KV-cache | ✅ Completed |
+| **LG Aimers** | LLM compression / quantization | — | ✅ Completed |
 
 ### 📫 Connect
 <div align="center">
