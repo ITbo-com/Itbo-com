@@ -2,10 +2,6 @@
   <a href="README.md">🇺🇸 English</a> &nbsp;·&nbsp; <a href="README.ko.md">🇰🇷 한국어</a>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&center=true&vCenter=true&width=600&color=58A6FF&lines=%EB%B3%B4%EC%95%88%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EA%B3%A0+%EB%A7%8C%EB%93%9C%EB%8A%94+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EB%B0%B1%EC%97%94%EB%93%9C%C2%B7%EB%B3%B4%EC%95%88+%40+pLAWcess" alt="typing banner" />
-</div>
-
 ## 👋 Who Am I
 
 > **보안을 이해하고 직접 만드는 풀스택 개발자** · 고려대학교 컴퓨터학과
@@ -52,7 +48,6 @@
 | [**Bill:ION**](https://github.com/orca-svg/agent-settlement) | 각자의 Gemini 비서끼리 청구·수락·이의·중재하는 정산 웹앱 | Gemini API · Firebase · Cloud Run · Node.js | 송금·**보안** — 계좌·위치 필드 암호화, 프롬프트 주입 대비, Firestore 규칙 테스트 · 🏅 GDGoC DevFest 2026 장려상 |
 | **금융보안 AI 아카데미 캠프**                                          | 금융 LLM 레드티밍 (금융보안원 × 셀렉트스타)         | LLM 레드티밍 · 가드레일 · OWASP LLM Top 10          | 🥇 **팀전 우수상** · 개인전 공격 성공 27/34 (ASR 79%)                                          |
 | [**리뷰 → 상품 검색**](https://github.com/ITbo-com/20262R0136DATA30400) | 어떤 상품인지 모르는 리뷰 5개로 5만 개 카탈로그에서 그 상품을 찾는 검색 (수업 Kaggle 대회, Recall@10) | Python · PyTorch · Transformers · BM25 · AWS SageMaker | 개인 수업 프로젝트 — 하이브리드 검색 → cross-encoder 재순위화 → 컬렉션 수준 증거 · 공개 리더보드 Recall@10 **0.50(BM25) → 0.87** · 스크립트 하나로 재현, ACM 형식 보고서 |
-| **LG Aimers**                                                | LLM 경량화·양자화                         | —                                           | ✅ 수료                                                                               |
 
 ### 📫 연락
 <div align="center">
